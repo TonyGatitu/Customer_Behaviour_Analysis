@@ -1,4 +1,8 @@
 **Customer Behaviour Analysis**
+ 🤔**Problem Statement**
+ A leading retail company wans to better understand its customers' shopping behavior in order to improve sales, customer satisfaction and long-term loyalty.The Management team has noticed changes in purchasing patterns across demographics,product categories and sales channels(online and offline).They are particularly interested in uncovering which factors such as discounts,reviews,seasons or payment preferences drive consumer decisions and repeat purchases.
+ Task: Analyzing the companys' consumer behaviour dataset ti answer the following overaching business question:
+ "How can the company leverage consumer shopping data to identify trends,improve consumer engagement and optimize marketing and product strategies"
 📊 **Project Overview**
 
 This project focuses on analyzing customer behaviour to uncover purchasing patterns, customer segments, and actionable business insights.

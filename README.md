@@ -1,2 +1,2 @@
 # Customer_Behaviour_Analysis
-D
+Data analysis project showcasing customer behaviour analysis using Python, SQL and Power BI.
